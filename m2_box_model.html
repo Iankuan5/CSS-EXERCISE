@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Box Model Demonstration</title>
+
+        <style>
+            /* Shared styles for both boxes */
+            .content-box,
+            .border-box {
+                width: 300px;
+                height: 200px;
+                padding: 20px;
+                border: 5px solid blue;
+                background-color: #add8e6;
+                margin: 20px auto;
+            }
+
+            /* Content-box model */
+            .content-box {
+                box-sizing: content-box;
+            }
+
+            /* Border-box model */
+            .border-box {
+                box-sizing: border-box;
+            }
+
+            h3 {
+                margin-top: 0;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="content-box">
+            <h3>Content-Box</h3>
+            <p>
+                In the content-box model, the width only applies to the content area. Padding and border are added outside the specified width. So the total width is calculated as 300px (content) + 40px (padding) + 10px (border) =
+                <strong>350px total width</strong>.
+            </p>
+        </div>
+
+        <div class="border-box">
+            <h3>Border-Box</h3>
+            <p>
+                In the border-box model, the width includes the content, padding, and border. This means the total width remains
+                <strong>300px</strong>, and the content area automatically adjusts to fit inside the box.
+            </p>
+        </div>
+    </body>
+</html>

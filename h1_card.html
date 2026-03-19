@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Card Layout</title>
+
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+            }
+
+            .card {
+                width: 300px;
+                border: 1px solid #ddd;
+                border-radius: 8px;
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                margin: 50px auto; /* center horizontally */
+                overflow: hidden; /* ensures rounded corners apply to image */
+            }
+
+            .card img {
+                width: 100%;
+                display: block;
+                border-top-left-radius: 8px;
+                border-top-right-radius: 8px;
+            }
+
+            .card-content {
+                padding: 15px;
+            }
+
+            .card h3 {
+                margin-top: 0;
+            }
+
+            .card p {
+                color: #555;
+            }
+
+            .card a {
+                display: inline-block;
+                margin-top: 10px;
+                padding: 8px 12px;
+                background-color: #007bff;
+                color: white;
+                text-decoration: none;
+                border-radius: 4px;
+            }
+
+            .card a:hover {
+                background-color: #0056b3;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="card">
+            <img src="https://placehold.co/300x200" alt="Card image" />
+
+            <div class="card-content">
+                <h3>Beautiful Nature</h3>
+                <p>Discover the beauty of nature through breathtaking landscapes and peaceful environments. Explore more and connect with the natural world around you.</p>
+                <a href="#">Learn More</a>
+            </div>
+        </div>
+    </body>
+</html>
